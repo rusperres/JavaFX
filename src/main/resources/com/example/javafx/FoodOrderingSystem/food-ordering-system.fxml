@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.javafx.FoodOrderingSystem.FoodOrderingSystemController">
+   <children>
+      <Label layoutX="153.0" layoutY="79.0" text="Foods" />
+      <Label layoutX="355.0" layoutY="79.0" text="Discounts" />
+      <CheckBox fx:id="cPizza" layoutX="153.0" layoutY="106.0" mnemonicParsing="false" text="Pizza" />
+      <CheckBox fx:id="cBurger" layoutX="153.0" layoutY="140.0" mnemonicParsing="false" text="Burger" />
+      <CheckBox fx:id="cFries" layoutX="154.0" layoutY="173.0" mnemonicParsing="false" text="Fries" />
+      <CheckBox fx:id="cSoftdrinks" layoutX="154.0" layoutY="205.0" mnemonicParsing="false" text="Softdrinks" />
+      <CheckBox fx:id="cTea" layoutX="154.0" layoutY="237.0" mnemonicParsing="false" text="Tea" />
+      <CheckBox fx:id="cSundae" layoutX="155.0" layoutY="270.0" mnemonicParsing="false" text="Sundae" />
+      <Button layoutX="273.0" layoutY="316.0" mnemonicParsing="false" onAction="#handleOrder" text="Order" />
+      <RadioButton fx:id="rbNone" layoutX="355.0" layoutY="106.0" mnemonicParsing="false" text="None" />
+      <RadioButton fx:id="rb5" layoutX="356.0" layoutY="140.0" mnemonicParsing="false" text="5% Off" />
+      <RadioButton fx:id="rb10" layoutX="356.0" layoutY="173.0" mnemonicParsing="false" text="10% Off" />
+      <RadioButton fx:id="rb15" layoutX="357.0" layoutY="205.0" mnemonicParsing="false" text="15% Off" />
+      <Label layoutX="267.0" layoutY="106.0" text="Php 100" />
+      <Label layoutX="267.0" layoutY="140.0" text="Php 80" />
+      <Label layoutX="267.0" layoutY="173.0" text="Php 65" />
+      <Label layoutX="267.0" layoutY="205.0" text="Php 55" />
+      <Label layoutX="267.0" layoutY="237.0" text="Php 50" />
+      <Label layoutX="267.0" layoutY="270.0" text="Php 40" />
+
+   </children>
+</AnchorPane>
